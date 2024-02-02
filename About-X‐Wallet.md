@@ -1,0 +1,1 @@
+XWallet is a crypto and fiat based wallet used to send and receive funds.
